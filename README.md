@@ -8,7 +8,7 @@ A web app that shows 30 random colors with their hex codes. Refresh the page to 
 - JavaScript
 
 ## Live demo
-https://yourusername.github.io/color-generator
+https://plutospark.github.io/color-generator/
 
 ## What I learned
 - Creating elements with the DOM
